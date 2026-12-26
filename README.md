@@ -1,4 +1,3 @@
-This project uses t# Garden Notes
 
 ## Project Description
 Garden Notes is a beginner-friendly gardening website that provides useful information and advice about growing plants.
