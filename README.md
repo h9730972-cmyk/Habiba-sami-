@@ -1,0 +1,1 @@
+This project uses text and CSS styling rather than images.
